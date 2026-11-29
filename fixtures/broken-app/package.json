@@ -1,0 +1,1 @@
+{"name":"broken-app","private":true,"scripts":{"build":"node src/main.js && node --test test/app.test.js"},"version":"1.0.0"}

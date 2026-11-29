@@ -1,0 +1,5 @@
+track = "Developer Workflow"
+track_number = 5
+agent = "CI Medic"
+pitch = "An autonomous on-call agent that detects a failed CI build, diagnoses the root cause from the logs, applies a safe minimal fix, and proves it by re-running the build — with guardrails in code, a live trace, and a kill switch."
+team = ["Nursidiq Muzahidin Taufiq"]

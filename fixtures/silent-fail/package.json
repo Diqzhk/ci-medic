@@ -1,0 +1,1 @@
+{"name":"silent-fail","private":true,"scripts":{"build":"node build.js"},"version":"1.0.0"}

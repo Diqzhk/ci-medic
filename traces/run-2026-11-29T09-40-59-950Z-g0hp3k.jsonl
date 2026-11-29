@@ -1,0 +1,5 @@
+{"ts":"2026-11-29T09:40:59.952Z","run_id":"2026-11-29T09-40-59-950Z-g0hp3k","seq":1,"type":"run_start","mode":"local","source":"/home/hatch/workspace/agentware/build/fixtures/slow-build","sandbox":"/home/hatch/workspace/agentware/build/.sandbox/2026-11-29T09-40-59-950Z-g0hp3k"}
+{"ts":"2026-11-29T09:40:59.955Z","run_id":"2026-11-29T09-40-59-950Z-g0hp3k","seq":2,"type":"tool_call","tool":"build.exec","cmd":"npm run build","attempt":0}
+{"ts":"2026-11-29T09:41:01.926Z","run_id":"2026-11-29T09-40-59-950Z-g0hp3k","seq":3,"type":"tool_result","tool":"build.exec","exitCode":1,"durationMs":1970,"timedOut":false,"killed":true,"logBytes":82,"log":"\n> slow-build@1.0.0 build\n> node build.js\n\nslow build started — hanging for 60s\n"}
+{"ts":"2026-11-29T09:41:01.926Z","run_id":"2026-11-29T09-40-59-950Z-g0hp3k","seq":4,"type":"killed","source":"kill switch during build","message":"Kill switch tripped (kill switch during build)"}
+{"ts":"2026-11-29T09:41:01.927Z","run_id":"2026-11-29T09-40-59-950Z-g0hp3k","seq":5,"type":"run_end","status":"KILLED","attempts":0,"reason":"Kill switch tripped (kill switch during build)","durationMs":1975}

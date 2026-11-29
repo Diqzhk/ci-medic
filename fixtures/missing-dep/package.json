@@ -1,0 +1,1 @@
+{"name":"missing-dep","private":true,"scripts":{"build":"node src/main.js"},"version":"1.0.0"}

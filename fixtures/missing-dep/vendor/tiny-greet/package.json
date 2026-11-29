@@ -1,0 +1,1 @@
+{"description":"A tiny greeting helper, vendored inside the missing-dep fixture so the fix works fully offline.","main":"index.js","name":"tiny-greet","version":"1.0.0"}
