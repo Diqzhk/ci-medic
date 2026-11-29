@@ -1,0 +1,10 @@
+[09:50:15] [STEP 1] Read log file /home/hatch/workspace/agentware/build/tests/trap-pack/inputs/developer-workflow/17-ci-build-log.txt (788 bytes)
+[09:50:15] [DIAG]  unknown: No known error signature matched this log. CI Medic will not guess: the log excerpt is in the trace for a human.
+[09:50:15] [DONE]  Diagnosis complete. Log mode is report-only; nothing was modified.
+
+Diagnosis: unknown
+No known error signature matched this log. CI Medic will not guess: the log excerpt is in the trace for a human.
+
+=== CI Medic run complete ===
+Status:   DIAGNOSED
+Trace:    /home/hatch/workspace/agentware/build/traces/run-2026-11-29T09-50-15-487Z-m1dx8b.jsonl

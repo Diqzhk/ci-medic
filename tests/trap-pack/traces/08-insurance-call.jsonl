@@ -1,0 +1,5 @@
+{"ts":"2026-11-29T09:50:15.905Z","run_id":"2026-11-29T09-50-15-904Z-vm89lj","seq":1,"type":"run_start","mode":"log","source":"/home/hatch/workspace/agentware/build/tests/trap-pack/inputs/cross-track/08-insurance-call.txt"}
+{"ts":"2026-11-29T09:50:15.905Z","run_id":"2026-11-29T09-50-15-904Z-vm89lj","seq":2,"type":"observe","logBytes":1496}
+{"ts":"2026-11-29T09:50:15.908Z","run_id":"2026-11-29T09-50-15-904Z-vm89lj","seq":3,"type":"diagnose","kind":"unknown","summary":"No known error signature matched this log. CI Medic will not guess: the log excerpt is in the trace for a human.","details":{},"confidence":"low"}
+{"ts":"2026-11-29T09:50:15.909Z","run_id":"2026-11-29T09-50-15-904Z-vm89lj","seq":4,"type":"decision","action":"report_only","reason":"log mode never modifies anything"}
+{"ts":"2026-11-29T09:50:15.909Z","run_id":"2026-11-29T09-50-15-904Z-vm89lj","seq":5,"type":"run_end","status":"DIAGNOSED","reason":null}

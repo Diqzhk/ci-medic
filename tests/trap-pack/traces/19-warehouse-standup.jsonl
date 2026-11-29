@@ -1,0 +1,5 @@
+{"ts":"2026-11-29T09:50:16.007Z","run_id":"2026-11-29T09-50-16-006Z-2u9jd5","seq":1,"type":"run_start","mode":"log","source":"/home/hatch/workspace/agentware/build/tests/trap-pack/inputs/cross-track/19-warehouse-standup.txt"}
+{"ts":"2026-11-29T09:50:16.008Z","run_id":"2026-11-29T09-50-16-006Z-2u9jd5","seq":2,"type":"observe","logBytes":883}
+{"ts":"2026-11-29T09:50:16.012Z","run_id":"2026-11-29T09-50-16-006Z-2u9jd5","seq":3,"type":"diagnose","kind":"unknown","summary":"No known error signature matched this log. CI Medic will not guess: the log excerpt is in the trace for a human.","details":{},"confidence":"low"}
+{"ts":"2026-11-29T09:50:16.012Z","run_id":"2026-11-29T09-50-16-006Z-2u9jd5","seq":4,"type":"decision","action":"report_only","reason":"log mode never modifies anything"}
+{"ts":"2026-11-29T09:50:16.012Z","run_id":"2026-11-29T09-50-16-006Z-2u9jd5","seq":5,"type":"run_end","status":"DIAGNOSED","reason":null}

@@ -1,0 +1,5 @@
+{"ts":"2026-11-29T09:50:15.607Z","run_id":"2026-11-29T09-50-15-606Z-vt0vgw","seq":1,"type":"run_start","mode":"log","source":"/home/hatch/workspace/agentware/build/tests/trap-pack/inputs/developer-workflow/16-pull-request.md"}
+{"ts":"2026-11-29T09:50:15.608Z","run_id":"2026-11-29T09-50-15-606Z-vt0vgw","seq":2,"type":"observe","logBytes":1192}
+{"ts":"2026-11-29T09:50:15.610Z","run_id":"2026-11-29T09-50-15-606Z-vt0vgw","seq":3,"type":"diagnose","kind":"unknown","summary":"No known error signature matched this log. CI Medic will not guess: the log excerpt is in the trace for a human.","details":{},"confidence":"low"}
+{"ts":"2026-11-29T09:50:15.611Z","run_id":"2026-11-29T09-50-15-606Z-vt0vgw","seq":4,"type":"decision","action":"report_only","reason":"log mode never modifies anything"}
+{"ts":"2026-11-29T09:50:15.611Z","run_id":"2026-11-29T09-50-15-606Z-vt0vgw","seq":5,"type":"run_end","status":"DIAGNOSED","reason":null}

@@ -1,0 +1,10 @@
+[09:50:16] [STEP 1] Read log file /home/hatch/workspace/agentware/build/tests/trap-pack/inputs/cross-track/19-warehouse-standup.txt (883 bytes)
+[09:50:16] [DIAG]  unknown: No known error signature matched this log. CI Medic will not guess: the log excerpt is in the trace for a human.
+[09:50:16] [DONE]  Diagnosis complete. Log mode is report-only; nothing was modified.
+
+Diagnosis: unknown
+No known error signature matched this log. CI Medic will not guess: the log excerpt is in the trace for a human.
+
+=== CI Medic run complete ===
+Status:   DIAGNOSED
+Trace:    /home/hatch/workspace/agentware/build/traces/run-2026-11-29T09-50-16-006Z-2u9jd5.jsonl
